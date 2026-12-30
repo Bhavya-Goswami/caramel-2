@@ -1,0 +1,19 @@
+{
+  "$schema": "https://t3.codes/schema/t3.json",
+  "defaultThreadEnvMode": "worktree",
+  "scripts": [
+    {
+      "name": "Caramel Studio (night train UI)",
+      "command": ".venv/bin/python studio.py --port 7860",
+      "icon": "play",
+      "previewUrl": "http://127.0.0.1:7860",
+      "autoOpenPreview": true,
+      "stopOnSettle": true
+    },
+    {
+      "name": "Generate bedtime story",
+      "command": ".venv/bin/python make_bedtime_story.py",
+      "icon": "play"
+    }
+  ]
+}

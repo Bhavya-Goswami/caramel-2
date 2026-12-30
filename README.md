@@ -2,6 +2,13 @@
 
 ![Caramel-2](cover.png)
 
+> **Local fork note:** this repository is a fork of
+> [naklecha/caramel-2](https://github.com/naklecha/caramel-2) (Apache-2.0). The
+> model, `caramel.py`, and `web.py` are upstream's work; the local additions
+> are the "Night Train" studio (`studio.py`), the bedtime-story generator
+> (`make_bedtime_story.py`), and the design docs — see
+> [local fork: the Night Train studio](#local-fork-the-night-train-studio).
+
 **Caramel-2 is a 1.1B parameter text-to-speech model that we believe is the current state-of-the-art at producing human-sounding audio.** It's free, open source and runs on consumer-grade hardware.
 
 You type a sentence and it says it like a person would. It can laugh, hesitate and stutter the way humans do. There are two English voices, one female and one male, and everything runs offline on a Mac with Apple Silicon.
@@ -172,6 +179,16 @@ To play audio while it's still being made, use `engine.stream(text, voice)`. It 
 ```
 
 Open http://127.0.0.1:7860, type some text, pick a voice and a tone, and press Generate. It works offline too.
+
+## local fork: the Night Train studio
+
+This checkout adds two local files on top of upstream:
+
+- `studio.py` — a dependency-free local web UI ("The Night Train — Caramel Studio"):
+  `.venv/bin/python studio.py --port 7860` → http://127.0.0.1:7860
+- `make_bedtime_story.py` — generates the 10-line bedtime story into `generations/`
+
+See `AGENTS.md` and `STUDIO_DESIGN.md` for details.
 
 ## license
 
